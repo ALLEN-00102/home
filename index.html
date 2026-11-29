@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALLEN 的网站导航</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh; font-family:"Segoe UI","Microsoft YaHei",sans-serif;
+    background:radial-gradient(ellipse at 20% 10%, #1b2735 0%, #090a0f 60%);
+    color:#e8eef5; display:flex; flex-direction:column; align-items:center;
+    padding:60px 20px;
+  }
+  h1 { font-size:2.2rem; letter-spacing:.15em; margin-bottom:8px; }
+  .sub { color:#8fa3b8; margin-bottom:50px; font-size:.95rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; max-width:960px; width:100%; }
+  .card {
+    position:relative; overflow:hidden; border-radius:16px; padding:28px 24px;
+    background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1);
+    text-decoration:none; color:inherit; transition:.25s; backdrop-filter:blur(6px);
+  }
+  .card:hover { transform:translateY(-5px); border-color:#4fa3ff; box-shadow:0 12px 30px rgba(79,163,255,.25); }
+  .card .icon { font-size:2.2rem; margin-bottom:14px; }
+  .card h2 { font-size:1.25rem; margin-bottom:8px; }
+  .card p { color:#9db1c5; font-size:.9rem; line-height:1.5; }
+  .card .tag { position:absolute; top:14px; right:14px; font-size:.7rem; padding:3px 10px; border-radius:999px;
+    background:rgba(79,163,255,.18); color:#7cc0ff; border:1px solid rgba(79,163,255,.35); }
+  footer { margin-top:60px; color:#5c6f82; font-size:.8rem; }
+</style>
+</head>
+<body>
+  <h1>🛰️ ALLEN 的站点导航</h1>
+  <div class="sub">所有已部署的网站 · 一站直达</div>
+  <div class="grid">
+    <a class="card" href="https://allen-00102.github.io/chernobyl-simulator/">
+      <span class="tag">在线</span>
+      <div class="icon">🧠</div>
+      <h2>NeuraLab 控制台</h2>
+      <p>神经网络实验平台：集群、任务、数据集与终端一体化管理界面。</p>
+    </a>
+    <a class="card" href="https://allen-00102.github.io/chernobyl-simulator/rbmk/">
+      <span class="tag">在线</span>
+      <div class="icon">☢️</div>
+      <h2>切尔诺贝利 RBMK 模拟器</h2>
+      <p>RBMK-1000 反应堆运行模拟，体验 1986 年 4 月 26 日的控制棒操作。</p>
+    </a>
+    <a class="card" href="https://allen-00102.github.io/plane-console/">
+      <span class="tag">在线</span>
+      <div class="icon">✈️</div>
+      <h2>AV-88 飞行模拟器控制台</h2>
+      <p>飞行模拟指令控制台：仪表、航电与指令界面。</p>
+    </a>
+  </div>
+  <footer>ALLEN-00102 · GitHub Pages</footer>
+</body>
+</html>
